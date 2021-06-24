@@ -32,11 +32,11 @@ To register a custom converter, use this command.
 using CustomCommandSystem.Integration;
 using AltV.Net;
 
-Alt.Core.SetCustomCommandConverter<Type>(int amountArgumentsNeeded, ConverterDelegate converter);
+Alt.Core.SetCustomCommandsConverter<Type>(int amountArgumentsNeeded, ConverterDelegate converter);
 ```
 Example:
 ```csharp
-Alt.Core.SetCustomCommandConverter<int>(1, (player, args, cancel) => int.Parse(args[0]));
+Alt.Core.SetCustomCommandsConverter<int>(1, (player, args, cancel) => int.Parse(args[0]));
 ```
 Use AltAsync.Do for code in converters!  
 It's not guaranteed that the converter code will be run in the main thread.
@@ -49,11 +49,11 @@ To register a custom async converter, use this command.
 using CustomCommandSystem.Integration;
 using AltV.Net;
 
-Alt.Core.SetCustomCommandAsyncConverter<Type>(int amountArgumentsNeeded, ConverterDelegate converter);
+Alt.Core.SetCustomCommandsAsyncConverter<Type>(int amountArgumentsNeeded, ConverterDelegate converter);
 ```
 Example:
 ```csharp
-Alt.Core.SetCustomCommandAsyncConverter<IPlayer>(1, PlayerConverter)
+Alt.Core.SetCustomCommandsAsyncConverter<IPlayer>(1, PlayerConverter)
 
 private async Task<IPlayer> PlayerConverter(IPlayer player, ArraySegment<string> args, CancelEventArgs cancelErrorMsgOnFail) 
 {
