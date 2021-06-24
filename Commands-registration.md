@@ -19,8 +19,8 @@ To register custom commands, use on of these codes.
 using CustomCommandSystem.Integration;
 using AltV.Net;
 
-Alt.Core.RegisterCustomCommand();
-Alt.Core.RegisterCustomCommand(Assembly assembly);
+Alt.Core.RegisterCustomCommands();
+Alt.Core.RegisterCustomCommands(Assembly assembly);
 ```
 The first one will register all the commands in the current assembly (project).  
 With the second one you can also register commands from any other assembly.
@@ -33,8 +33,8 @@ To unregister custom commands, use on of these codes.
 using CustomCommandSystem.Integration;
 using AltV.Net;
 
-Alt.Core.UnregisterCustomCommand();
-Alt.Core.UnregisterCustomCommand(Assembly assembly);
+Alt.Core.UnregisterCustomCommands();
+Alt.Core.UnregisterCustomCommands(Assembly assembly);
 ```
 The first one will unregister all the commands in the current assembly (project).  
 With the second one you can also unregister commands from any other assembly.  
