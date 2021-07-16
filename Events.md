@@ -21,7 +21,7 @@ public void AddEvents()
 private void BeforeCommandExecute(IPlayer player, UserInputData userInputData, object?[] args, CancelEventArgs cancelEventArgs) 
 {
     // If we have only one kick method with one parameter and BeforeCommandExecute is triggered
-    // the entry in args will be valid and must exists. So there has to be a player entry in args[0]
+    // the entry in args will be valid and must exist. So there has to be a player entry in args[0]
     if (userInputData.Command == "kick" && args[0] is IPlayer { Name: "Bonus" }) 
     {
         player.SendChatMessage("You can't kick Bonus!!");
