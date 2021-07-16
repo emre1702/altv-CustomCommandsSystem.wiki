@@ -4,10 +4,17 @@ Yes:
 * BeforeCommandExecute
 * AfterCommandExecute
 
-All events are in CustomCommandsSystem.Integration.
+All events are in [CustomCommandsSystem.Integration](https://github.com/emre1702/altv-CustomCommandsSystem/blob/master/Integration/Events.cs).  
 Check their comments for more info.
 
-### Example
+## What could I do with events?
+Do things you would want to do before or after every command execute.  
+For example: **Logging**
+
+## Example
+
+The check in BeforeCommandExecute in this example is not a good way to check for a requirement.  
+Better use [Requirement checkers](https://github.com/emre1702/altv-CustomCommandsSystem/wiki/Requirement-checkers) instead.
 
 ```csharp
 using CustomCommandsSystem.Integration;
@@ -28,11 +35,11 @@ private void BeforeCommandExecute(IPlayer player, UserInputData userInputData, o
         cancelEventArgs.Cancel = true;
         return;
     }
-    Console.WriteLine("Executing command");
+    Console.WriteLine($"{player.Name} is executing command");
 }
 
 private void AfterCommandExecute(IPlayer player, UserInputData userInputData, object?[] args) 
 {
-    Console.WriteLine($"Executed command {userInputData.Command}. The text the player wrote: {userInputData.Message}");
+    Console.WriteLine($"{player.Name} executed command {userInputData.Command}. The text the player wrote: \"{userInputData.Message}\"");
 }
 ```
