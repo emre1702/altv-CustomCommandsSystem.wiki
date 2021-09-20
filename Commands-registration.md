@@ -7,7 +7,7 @@ The command can be private, public, static, non-static etc., it doesn't matter.
 
 Yes! If you have non-static command methods, the system will need exactly one instance of that class.  
 For more information, read this article:  
-https://github.com/emre1702/altv-CustomCommandsSystem/wiki/Instance-for-instance-methods
+[Instance for instance methods](https://github.com/emre1702/altv-CustomCommandsSystem/wiki/Instance-for-instance-methods)
 
 ## Register
 
