@@ -3,14 +3,11 @@
 If you register the commands, the system will search in that specific assembly for all methods with a "CustomCommand" attribute.  
 The command can be private, public, static, non-static etc., it doesn't matter.
 
-
 ## Anything to be worried about?
 
 Yes! If you have non-static command methods, the system will need exactly one instance of that class.  
-So that will automatically create an instance (max 1) of that class on commands register.  
-If you have any code in a parameterless constructor, the code will be executed. 
-If you don't have any parameterless constructor, the code will fail.  
-For more info read the comment on RegisterCustom method (see below) in C#.
+For more information, read this article:  
+https://github.com/emre1702/altv-CustomCommandsSystem/wiki/Instance-for-instance-methods
 
 ## Register
 
